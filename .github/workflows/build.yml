@@ -12,7 +12,3 @@ jobs:
           git clone --recursive https://github.com/theos/theos.git $HOME/theos
           cd Tweak
           make THEOS=$HOME/theos clean all
-      - uses: actions/upload-artifact@v4
-        with:
-          name: kingPort-dylib
-          path: Tweak/.theos/_/Library/MobileSubstrate/DynamicLibraries/*.dylib
